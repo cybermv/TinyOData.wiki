@@ -1,1 +1,1 @@
-Welcome to the TinyOData wiki!
+This wiki will be explaining the usage of the TinyOData library. More pages will be added over time.
